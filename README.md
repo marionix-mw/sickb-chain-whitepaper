@@ -4,11 +4,11 @@
 
 ## Status of this document
 
-This repository is the author's archive of the whitepaper as it was released on March 1, 2026. It describes the vision, architecture and plans of SickB Chain as they stood at that time.
+This repository is the author's archive of the SickB Chain whitepaper v2.0 as it was released on March 1, 2026. It is a historical edition and has been superseded by later changes to the project. SickB Digital LLC does not endorse it as its current official whitepaper or technical documentation. Current information on the project is published by SickB Digital LLC.
 
-The author stepped down as Chief Operating Officer on March 27, 2026 and has held no official role in the project since then. The project's direction has moved away from the vision described in this document, and the author does not share it. He has no influence on its development, operations, tokens or communication, and he is no longer invested. Later products, changes and statements of the project are not part of this document and are not endorsed by the author.
+The author worked and invested for the vision described in this document. The project has since moved in a different direction, and he chose not to follow it.
 
-The current official documentation of the project is maintained by SickB Digital LLC.
+The author served as COO of the SickB Chain project until March 27, 2026. This was a volunteer project role, not a corporate office of SickB Digital LLC. He has held no role in the project since then, has no influence on its development, operations, tokens or communication, has no affiliation with or authorization from SickB Digital LLC, and is no longer invested. Later products, changes and statements of the project are not part of this document and are not endorsed by the author.
 
 This document is not financial advice and not an invitation to buy any token.
 
@@ -51,8 +51,8 @@ Resources and legal disclaimers.
 
 ## Authorship and rights
 
-Written by **Mario Wagner (Marionix)**, Chief Operating Officer of SickB Digital LLC until March 27, 2026.
-Based on the technical vision and architecture of **Josh Spoehr (SickB)**, Chief Executive Officer and Founder.
+Written by **Mario Wagner (Marionix)**, COO of the SickB Chain project until March 27, 2026 (volunteer project role, not a corporate officer of SickB Digital LLC).
+Based on the technical vision and architecture of **Josh Spoehr (SickB)**, founder of SickB.
 
 One built the chain. The other built the bridge to understanding it.
 
